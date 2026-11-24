@@ -1,0 +1,35 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: .5rem;
+    padding-left: 5rem;
+    padding-right: 5rem;
+}
+
+.logo {
+  width: 60px;
+  height: auto;
+}
+
+.nav {
+  display: flex;
+}
+
+.nav a {
+  padding: 1rem;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  color: #0b2a4a;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  border-color: #0b5fc6;
+  background-color: #e8f2ff;
+  color: #084a9c;
+}
