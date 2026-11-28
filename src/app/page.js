@@ -1,21 +1,22 @@
 import styles from "./page.module.css";
+import Header from "@/components/Header";
 
 
 
 export default function Home() {
   return (
     <>
-    <header className={styles.header}>
-      <img className={styles.logo} src="/images/logo-icon.png" />
+    <Header />
 
-      <nav className={styles.nav}>
-        <a href="/login">Log In</a>
-        <a href="/sign-up">Sign Up</a>
-      </nav>
-    </header>
-
-    <main>
+    <main className={styles.main}>
+      <section className={styles.hero}>
+      <div>
       <h1>Picture The Move</h1>
+      <p>Explore the costs, benefits, and tradeoffs of your next move.</p>
+      </div>
+      <img className={styles.map} src="/images/map.png" />
+      </section>
+      <img className={styles.landscape} src="/images/landscape.png" />
     </main>
 
     </>

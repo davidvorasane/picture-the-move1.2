@@ -1,15 +1,8 @@
-
-
-
-:root {
-
-}
-
-
 body {
-    background: #f7f9fc;
-
-
+  background: radial-gradient(circle at 80% 40%, #bcdcff 0%, #eaf4ff 35%, #f7f9fc 65%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 * {
