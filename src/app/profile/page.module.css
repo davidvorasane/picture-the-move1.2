@@ -1,3 +1,4 @@
+
 .hero {
   background-image: url("/images/landscape.png");
   background-size: cover;
@@ -25,14 +26,9 @@
 
 .dashboard {
   display: grid;
-  grid-template-columns: 1.5fr 1fr;
+  grid-template-columns: 1.2fr 1fr;
   gap: 1.5rem;
   padding: 1rem 5rem 3rem;
-}
-
-.snapshot {
-  grid-column: 1;
-  grid-row: 1 / span 2;
 }
 
 .findCities {
@@ -45,7 +41,7 @@
   grid-row: 2;
 }
 
-.snapshot, .findCities, .savedCities {
+.findCities, .savedCities {
   background-color: white;
   padding: 2rem;
   border: 1px solid #c7d7e8;
@@ -53,57 +49,21 @@
   box-shadow: 0 4px 12px #d6dee8;
 }
 
-.snapshotList {
-  list-style: none;
-  margin: 1.5rem 0 0;
-  padding: 0;
-}
-
-.snapshotList li {
-  display: flex;
-  justify-content: space-between;
+.searchButton {
+  display: inline-flex;
   align-items: center;
-  padding: 1rem 0;
-  border-bottom: 1px solid #e2eaf3;
-  color: #0b2a4a;
-}
-
-.snapshotList span {
-  background-color: #eef5fc;
-  color: #52708e;
-  padding: 0.35rem 0.65rem;
-  border-radius: 20px;
-  font-size: 0.85rem;
-}
-
-.snapshotHeader {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-}
-
-.snapshotHeader h2 {
-  margin: 0;
-  color: #0b2a4a;
-}
-
-.snapshotHeader p {
-  margin-top: 0.5rem;
-  color: #52708e;
-}
-
-.snapshotHeader button {
-  padding: 0.65rem 1rem;
-  border: none;
-  border-radius: 10px;
-  background-color: #0b5fc6;
-  color: white;
-  font-family: inherit;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 12px 24px;
+  background-color: #79bd45;
+  color: #ffffff;
+  text-decoration: none;
   font-weight: 600;
-  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
 }
 
-.snapshotHeader button:hover {
-  background-color: #084a9c;
+.searchButton:hover {
+  background-color: #65a638;
 }

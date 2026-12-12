@@ -4,6 +4,8 @@ import jwt from "jsonwebtoken";
 import pool from "@/lib/db";
 import { redirect } from "next/navigation";
 import ProfileHeader from "@/components/ProfileHeader";
+import LifeSnapshot from "@/components/LifeSnapshot";
+import Link from "next/link";
 
 export default async function Profile() {
 
@@ -18,14 +20,13 @@ export default async function Profile() {
   const result = await pool.query("SELECT id, name, email FROM users WHERE id = $1",
   [decoded.userId]);
   const user = result.rows[0];
+  if (!user) redirect("/login");
 
   return (
     <>
-
     <ProfileHeader showTitle />
 
     <main>
-
     <section className={styles.hero}>
     <h1>My Profile</h1>
     </section>
@@ -40,31 +41,16 @@ export default async function Profile() {
 
      <div className={styles.dashboard}>
 
-     <section className={styles.snapshot}>
-
-     <div className={styles.snapshotHeader}>
-     <div>
-      <h2>Your Life Snapshot</h2>
-      <p>A quick look at what matters most to you right now.</p>
-     </div>
-
-     <button type="button">Edit Life Snapshot</button>
-     </div>
-
-     <ul className={styles.snapshotList}>
-     <li> Personal <span>Not completed</span></li>
-     <li> Current City <span>Not completed</span></li>
-     <li> Home & Family <span>Not completed</span></li>
-     <li> Work & Income <span>Not completed</span></li>
-     <li> Transportation & Commute <span>Not completed</span></li>
-     <li> Lifestyle & Priorities <span>Not completed</span></li>
-     <li> Moving Goals <span>Not completed</span></li>
-     </ul>
-
-     </section>
+     <LifeSnapshot />
 
      <section className={styles.findCities}>
      <h2>Find New Cities</h2>
+     <p>
+     Explore new cities and discover what they have to offer.
+     </p>
+     <Link href="/search" className={styles.searchButton}>
+     Search Cities
+     </Link>
      </section>
 
      <section className={styles.savedCities}>
