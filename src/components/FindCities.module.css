@@ -1,0 +1,112 @@
+
+.container {
+  background-color: white;
+  width: 80%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem;
+  border: 1px solid #c7d7e8;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px #d6dee8;
+}
+
+.selectors {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.field label {
+  color: #0b2a4a;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.field select {
+  width: 100%;
+  height: 60px;
+  padding: 0 1rem;
+  background-color: white;
+  color: #29496b;
+  font-size: 1rem;
+  border: 1px solid #b9d2ee;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.field select:disabled {
+  background-color: #f0f4f8;
+  color: #8795a8;
+  cursor: not-allowed;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.backButton,
+.searchButton {
+  min-width: 180px;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.backButton {
+  background-color: white;
+  color: #0b5fc6;
+  border: 1px solid #0b5fc6;
+}
+
+.backButton:hover {
+  background-color: #eef5fc;
+}
+
+.searchButton {
+  background-color: #79bd45;
+  color: white;
+  border: none;
+}
+
+.searchButton:hover:not(:disabled) {
+  background-color: #65a638;
+}
+
+.searchButton:disabled {
+  background-color: #a9c98d;
+  cursor: not-allowed;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+    padding: 1.5rem;
+  }
+
+  .selectors {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .buttons {
+    flex-direction: column-reverse;
+  }
+
+  .backButton,
+  .searchButton {
+    width: 100%;
+  }
+}

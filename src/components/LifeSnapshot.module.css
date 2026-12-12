@@ -62,3 +62,23 @@
   border-radius: 20px;
   font-size: 0.85rem;
 }
+
+.editButton {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #36c27b;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.editButton:hover {
+  background-color: #2da968;
+}
+
+.snapshotList li span.completed {
+  color: #2da968;
+  font-weight: 700;
+}

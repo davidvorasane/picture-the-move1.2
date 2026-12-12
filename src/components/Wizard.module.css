@@ -1,0 +1,100 @@
+
+.wizard {
+  width: 90%;
+  max-width: 850px;
+  margin: 0 auto 3rem;
+  padding: 2.5rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.wizard h2 {
+  color: #0b2a4a;
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.wizard p {
+  color: #29496b;
+  margin-bottom: 2rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.field label {
+  color: #0b2a4a;
+  font-weight: 600;
+}
+
+.field select,
+.field input:not([type="checkbox"]) {
+  width: 100%;
+  min-height: 52px;
+  padding: 0.85rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #29496b;
+  font-size: 1rem;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: #36c27b;
+  box-shadow: 0 0 0 3px rgba(54, 194, 123, 0.15);
+}
+
+/* Checkbox styling */
+.field input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  min-height: auto;
+  padding: 0;
+  margin-right: 8px;
+  accent-color: #36c27b;
+  cursor: pointer;
+}
+
+.field label:has(input[type="checkbox"]) {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 400;
+  margin-bottom: 0.4rem;
+  cursor: pointer;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.buttons button {
+  padding: 0.8rem 1.8rem;
+  background-color: #36c27b;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background-color: #2da968;
+}
+
+@media (max-width: 768px) {
+  .wizard {
+    padding: 1.5rem;
+  }
+}

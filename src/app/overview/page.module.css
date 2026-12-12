@@ -1,0 +1,264 @@
+
+.main {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 1rem 2rem 1.2rem;
+  text-align: center;
+}
+
+.hero h1 {
+  color: #0b2a4a;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+.underline {
+  width: 8rem;
+  height: 6px;
+  background-color: #36c27b;
+  border-radius: 10px;
+  margin: 0.5rem auto;
+}
+
+.hero p {
+  color: #29496b;
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.backButton {
+  position: absolute;
+  left: 2rem;
+  top: 1.4rem;
+  padding: 0.75rem 1rem;
+  background-color: #0b2a4a;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.backButton:hover {
+  background-color: #0b5fc6;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1rem;
+  width: 94%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.card {
+  grid-column: span 2;
+  min-width: 0;
+  padding: 0.25rem;
+  background-color: white;
+  border: 1px solid #c7d7e8;
+  border-radius: 15px;
+  box-shadow: 0 3px 8px #b8cfe4;
+  overflow: hidden;
+}
+
+.card h2 {
+  color: white;
+  background-color: #0b2a4a;
+  font-size: 1.15rem;
+  font-weight: 700;
+  padding: 0.4rem 1rem;
+  border-radius: 10px;
+}
+
+.metricRows {
+  padding: 0.35rem 0.55rem;
+}
+
+.metricRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 1.9rem;
+  padding: 0.2rem 0.7rem;
+  color: #0b2a4a;
+  font-size: 0.9rem;
+  line-height: 1.25;
+}
+
+.metricRow:nth-child(even) {
+  background-color: #e8f4e8;
+  border-radius: 4px;
+}
+
+.metricRow span {
+  min-width: 0;
+}
+
+.metricRow strong {
+  color: #176b20;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.cityProfile {
+  grid-column: 1 / -1;
+  padding: 0.25rem;
+}
+
+.profileMetrics {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  background-color: #edf8ed;
+  padding: 0.6rem 0.2rem;
+}
+
+.profileMetric {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  text-align: center;
+  border-right: 1px solid #9eafbd;
+}
+
+.profileMetric:last-child {
+  border-right: none;
+}
+
+.profileMetric span {
+  color: #0b2a4a;
+  font-size: 0.9rem;
+}
+
+.profileMetric strong {
+  color: #176b20;
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.wideCard {
+  grid-column: span 3;
+}
+
+.landscape {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: auto;
+}
+
+.message {
+  color: #0b2a4a;
+  font-size: 1.2rem;
+  text-align: center;
+  margin: 3rem 1rem 1rem;
+}
+
+@media (max-width: 1000px) {
+  .dashboard {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .card,
+  .wideCard {
+    grid-column: span 1;
+  }
+
+  .cityProfile {
+    grid-column: 1 / -1;
+  }
+
+  .profileMetrics {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 0.75rem;
+  }
+
+  .profileMetric:nth-child(3) {
+    border-right: none;
+  }
+
+  .profileMetric:nth-child(4) {
+    border-right: 1px solid #9eafbd;
+  }
+
+  .hero {
+    padding-top: 4.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 4.5rem 1rem 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .backButton {
+    left: 1rem;
+    top: 0.75rem;
+    font-size: 0.85rem;
+    padding: 0.6rem 0.8rem;
+  }
+
+  .dashboard {
+    grid-template-columns: 1fr;
+    width: 92%;
+  }
+
+  .card,
+  .wideCard,
+  .cityProfile {
+    grid-column: 1;
+  }
+
+  .profileMetrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .profileMetric:nth-child(3) {
+    border-right: 1px solid #9eafbd;
+  }
+
+  .profileMetric:nth-child(even) {
+    border-right: none;
+  }
+
+  .profileMetric strong {
+    font-size: 1.4rem;
+  }
+
+  .metricRow {
+    font-size: 0.85rem;
+  }
+
+  .metricRow strong {
+    font-size: 0.9rem;
+  }
+}

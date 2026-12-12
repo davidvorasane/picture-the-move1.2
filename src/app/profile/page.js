@@ -22,13 +22,20 @@ export default async function Profile() {
   const user = result.rows[0];
   if (!user) redirect("/login");
 
+  const answersResult = await pool.query(
+  "SELECT user_answers FROM user_answers WHERE user_id = $1",
+  [user.id]
+  );
+  const isCompleted = answersResult.rows.length > 0;
+
   return (
     <>
     <ProfileHeader showTitle />
 
-    <main>
+    <main className={styles.main}>
     <section className={styles.hero}>
     <h1>My Profile</h1>
+    <div className={styles.underline}></div>
     </section>
 
      <section className={styles.welcome}>
@@ -41,7 +48,7 @@ export default async function Profile() {
 
      <div className={styles.dashboard}>
 
-     <LifeSnapshot />
+     <LifeSnapshot isCompleted={isCompleted} />
 
      <section className={styles.findCities}>
      <h2>Find New Cities</h2>
@@ -57,6 +64,12 @@ export default async function Profile() {
      <h2>Saved Cities</h2>
      </section>
      </div>
+
+     <img
+      className={styles.landscape}
+      src="/images/landscape.png"
+      alt="Mountain landscape"
+    />
 
     </main>
     </>
