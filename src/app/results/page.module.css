@@ -1,0 +1,108 @@
+
+.main {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.backContainer {
+  width: 90%;
+  max-width: 1400px;
+  margin: 2rem auto 0;
+}
+
+.backButton {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  color: #ffffff;
+  background-color: #0b2a4a;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.backButton:hover {
+  background-color: #29496b;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.hero h1 {
+  color: #0b2a4a;
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  margin-bottom: 1rem;
+}
+
+.underline {
+  width: 7rem;
+  height: 6px;
+  background-color: #36c27b;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.hero p {
+  color: #29496b;
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1.6;
+  max-width: 48rem;
+}
+
+.results {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto 3rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.resultCard {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border-top: 5px solid #36c27b;
+}
+
+.resultCard h2 {
+  color: #0b2a4a;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.resultCard p {
+  color: #29496b;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.landscape {
+  width: 100%;
+  display: block;
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+  }
+
+  .results {
+    grid-template-columns: 1fr;
+  }
+}

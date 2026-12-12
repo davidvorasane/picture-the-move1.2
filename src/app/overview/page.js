@@ -210,7 +210,11 @@ export default async function Overview({ searchParams }) {
       <main className={styles.main}>
         <section className={styles.hero}>
           <Link href="/search" className={styles.backButton}>
-            ← Back to Search
+            Back to Search
+          </Link>
+          <Link href={`/results?city=${city.city_id}`}
+          className={styles.resultsButton}>
+            My Results
           </Link>
 
           <h1>{city.city_name}, {city.state_name}</h1>

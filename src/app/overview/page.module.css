@@ -57,9 +57,28 @@
   background-color: #0b5fc6;
 }
 
+.resultsButton {
+  position: absolute;
+  right: 2rem;
+  top: 1.4rem;
+  padding: 0.75rem 1rem;
+  background-color: #36c27b;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.resultsButton:hover {
+  background-color: #2da968;
+}
+
 .dashboard {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
   width: 94%;
   max-width: 1400px;
@@ -67,7 +86,7 @@
 }
 
 .card {
-  grid-column: span 2;
+  flex: 1 1 calc(33.333% - 1rem);
   min-width: 0;
   padding: 0.25rem;
   background-color: white;
@@ -120,18 +139,19 @@
 }
 
 .cityProfile {
-  grid-column: 1 / -1;
+  flex: 1 1 100%;
   padding: 0.25rem;
 }
 
 .profileMetrics {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  display: flex;
+  flex-wrap: wrap;
   background-color: #edf8ed;
   padding: 0.6rem 0.2rem;
 }
 
 .profileMetric {
+  flex: 1 1 16.666%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -158,7 +178,7 @@
 }
 
 .wideCard {
-  grid-column: span 3;
+  flex: 1 1 calc(50% - 1rem);
 }
 
 .landscape {
@@ -176,30 +196,13 @@
 }
 
 @media (max-width: 1000px) {
-  .dashboard {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .card,
   .wideCard {
-    grid-column: span 1;
+    flex-basis: calc(50% - 1rem);
   }
 
-  .cityProfile {
-    grid-column: 1 / -1;
-  }
-
-  .profileMetrics {
-    grid-template-columns: repeat(3, 1fr);
-    row-gap: 0.75rem;
-  }
-
-  .profileMetric:nth-child(3) {
-    border-right: none;
-  }
-
-  .profileMetric:nth-child(4) {
-    border-right: 1px solid #9eafbd;
+  .profileMetric {
+    flex-basis: 33.333%;
   }
 
   .hero {
@@ -227,22 +230,27 @@
     padding: 0.6rem 0.8rem;
   }
 
+  .resultsButton {
+    right: 1rem;
+    top: 0.75rem;
+    font-size: 0.85rem;
+    padding: 0.6rem 0.8rem;
+  }
+
   .dashboard {
-    grid-template-columns: 1fr;
+    flex-direction: column;
     width: 92%;
   }
 
   .card,
   .wideCard,
   .cityProfile {
-    grid-column: 1;
+    flex: 1 1 auto;
+    width: 100%;
   }
 
-  .profileMetrics {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .profileMetric:nth-child(3) {
+  .profileMetric {
+    flex-basis: 50%;
     border-right: 1px solid #9eafbd;
   }
 
