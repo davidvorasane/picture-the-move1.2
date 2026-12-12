@@ -1,4 +1,5 @@
 import styles from "./page.module.css";
+import savedStyles from "@/components/SavedCities.module.css";
 import { cookies } from "next/headers";
 import jwt from "jsonwebtoken";
 import pool from "@/lib/db";
@@ -62,6 +63,9 @@ export default async function Profile() {
 
      <section className={styles.savedCities}>
      <h2>Saved Cities</h2>
+     <button type="button" className={savedStyles.viewButton}>
+        View
+     </button>
      </section>
      </div>
 
